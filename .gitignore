@@ -1,0 +1,8 @@
+logs
+results
+*.tmp
+runs_fine_tuning
+*.tex
+__pycache__
+.vscode
+*.zip
